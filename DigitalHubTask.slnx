@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DigitalHubTask.API/DigitalHubTask.API.csproj" />
+  <Project Path="DigitalHubTask.Application/DigitalHubTask.Application.csproj" />
+  <Project Path="DigitalHubTask.Domian/DigitalHubTask.Domian.csproj" />
+  <Project Path="DigitalHubTask.Infrastructure/DigitalHubTask.Infrastructure.csproj" />
+  <Project Path="DigitalHubTask.Persistence/DigitalHubTask.Persistence.csproj" />
+  <Project Path="DigitalHubTask.SharedKernel/DigitalHubTask.SharedKernel.csproj" Id="ec809c20-acfe-4b06-8e81-e7aeb72755a5" />
+</Solution>
